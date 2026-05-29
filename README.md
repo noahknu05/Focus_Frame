@@ -19,10 +19,10 @@ The app runs in the background and saves your time data automatically.
 
 ## Requirements
 
-You need Python 3.10 or newer and the following packages:
+You need Python 3.10 or newer. Install dependencies with:
 
 ```
-pip install pywinctl psutil pandas matplotlib
+pip install -r requirements.txt
 ```
 
 The app only works on Windows because it uses the Windows hosts file for web blocking and needs admin rights to kill processes and edit system files.
@@ -92,6 +92,8 @@ When you open the app there are 4 tabs:
 **data_handler_f.py** - The DataHandler class. Manages saving and loading time tracking data to CSV files. Files are stored in %APPDATA%\FocusFrame so they persist between sessions.
 
 **plot.py** - The Stats_plotter class. A helper for embedding matplotlib charts inside a tkinter window. Used by the stats tab.
+
+**requirements.txt** - Python package dependencies. Install with `pip install -r requirements.txt`.
 
 **FocusFrame.spec** - PyInstaller config file for building the exe. Includes the logo and requests admin rights.
 
